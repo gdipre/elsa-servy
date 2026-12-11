@@ -1,0 +1,13 @@
+# Datos (no se suben al repositorio)
+*.xlsx
+*.xls
+*.csv
+datos/
+
+# Salidas generadas por el código
+salidas_pro/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
